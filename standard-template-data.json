@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-12-14T06:38:49.148277135Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-12-14T06:40:44.728758494Z",
     "templateType": "trip_i",
     "propertyId": "01a22c02-14cf-7b22-bc14-ae18c75f0e82",
     "homepageId": "01a2732b-56fd-78fc-bd24-8af8f97ed366"
@@ -2471,7 +2471,16 @@
               },
               "closing": {
                 "title": "",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a27348-3900-74ac-a514-a1ff1ae3e25b",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2732b-56fd-78fc-bd24-8af8f97ed366/index_closing/1797230442017-xo099btr38.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "videos": [ ],
                 "mediaType": "image",
                 "description": ""
@@ -2494,14 +2503,32 @@
               },
               "gallery": {
                 "title": "",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a27348-3769-7b8d-b498-c023565a991a",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2732b-56fd-78fc-bd24-8af8f97ed366/index_gallery/1797230442014-pkjvpteyfw.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "videos": [ ],
                 "mediaType": "image",
                 "description": ""
               },
               "signature": {
                 "title": "",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a27348-37f2-7d3c-beed-679706a3ec09",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2732b-56fd-78fc-bd24-8af8f97ed366/index_signature/1797230442018-7u4wjrbpp5.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "videos": [ ],
                 "mediaType": "image",
                 "description": ""
