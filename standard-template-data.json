@@ -1,0 +1,1742 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "generatedAt": "2026-12-14T06:09:19.757257037Z",
+    "templateType": "trip_i",
+    "propertyId": "01a22c02-14cf-7b22-bc14-ae18c75f0e82",
+    "homepageId": "01a2732b-56fd-78fc-bd24-8af8f97ed366"
+  },
+  "property": {
+    "id": "01a22c02-14cf-7b22-bc14-ae18c75f0e82",
+    "name": "선재도 일루아 오션뷰 스파 펜션",
+    "nameEn": "Seonjaedo Ilua Ocean View Spa Pension",
+    "description": "파도 빛 오션뷰와 월풀·스위밍 스파, 와인바 파티룸까지 품은 독채 힐링 공간입니다. 선재도 목섬 곁에서 연인·가족과 특별한 추억을 만들어보세요",
+    "subtitle": "",
+    "address": "인천 옹진군 영흥면 선재로170번안길 42-42 일루아펜션",
+    "latitude": 37.2449699621506,
+    "longitude": 126.530874358046,
+    "contactPhone": [
+      "010-4454-1255"
+    ],
+    "contactEmail": "",
+    "checkin": "15:00",
+    "checkout": "11:00",
+    "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22:00 이후 입실 시 펜션에 사전 문의 바랍니다.",
+    "usageGuide": "- 애견동반 불가합니다.\n- 미성년자는 보호자 동반 없이 입실이 불가합니다.\n- 객실 내 육류, 튀김류, 생선류 조리 불가합니다.\n- 객실 내에서는 화재위험물질 (화약, 폭죽 등)은 사용하실 수 없습니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22:00 이후 입실 시 펜션에 사전 문의 바랍니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 무료\n(1박기준/현장결제)\n※ 유아도 기준인원에 포함됩니다\n※ 최대인원 초과 불가합니다.\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 개별 테라스\n- 바베큐 형태: 숯\n- 제공 구성: 슻+그릴\n- 이용 요금: 2인: 20,000원 / 1인 추가 시 5,000원(1박기준/현장결제)\n- 신청:사전예약\n- 이용 시간: 15:00 ~ 22:00\n- 준비 소요시간: 10분\n- 우천 시: 가능\n- 동계 시: 가능\n- 강풍 시: 가능\n\n[공용수영장]\n- 운영 기간: 4월~10월\n- 이용 시간: 09:00~11:00\n- 15:00~21:00 \n- 온도: 냉수\n- 이용 복장: 래시가드, 수영복\n- 수영장 크기: 25평\n- 우천 시 이용 가능\n\n[개별수영장]\n- 이용 객실: 인피니티풀빌라, VIP스위트풀하우스\n- 운영 계절: 사계절 \n- 온도: 온수\n- 이용 요금: 30,000원(1박기준/현장결제)\n- 이용 복장: 래시가드, 수영복 \n- 수영장 크기: 4m x 1.2m (수용 인원 4명 이상) \n※ 우천 시 이용 가능(실내 운영)\n\n[스파]\n[월풀스파]\n- 이용 객실: 비스타 스파\n- 수용 인원: 2인\n- 욕실용품 및 입욕제 제공\n\n[제트스파]\n- 이용 객실: 디럭스 스파, 스위트 펜트하우스, 그랜드 펜트하우스, Vip 스위트풀하우스\n- 수용 인원: 4~6인\n\n[스위밍스파+제트스파]\n- 이용 객실: 인피니티풀빌라\n- 수용 인원: 4~8인\n\n※ 공통 이용 안내\n- 이용 요금: 무료\n- 이용 시간: ~22:00\n- 온도 조절: 가능\n\n[부대시설]\n- 카페\n- 조개 그림 그리기 체험, 엽서 제작(캘리그라피) 체험\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 소화기 보유\n- 연기 감지기 보유\n- 자전거 대여\n- 만화책 대여\n- 엘레베이터 미보유\n- 넷플릭스 이용 가능\n※ 넷플릭스 개인계정 필요\n- OTT, 디즈니+, 티빙 이용 가능\n※ OTT 개인계정 필요\n\n[주변 여행지]\n- 선재도 목섬: 차량 3분\n- 장경리 해수욕장: 차량 15분\n- 수산물 직판장: 차량 5분\n- 바다낚시: 차량 5분\n- 갯벌체험: 차량 3분\n- 십리포 해수욕장: 차량 10분\n- 제부도: 차량 15분\n- 해솔길 구봉도: 차량 5분\n- 아일랜드골프장: 차량 5분\n\n[주차장]\n- 주차장 보유\n- 요금: 무료\n- 주차 대수: 최대 11대\n- 위치: 펜션 바로 앞\n- 전기차 충전기 이용 불가\n\n[픽업]\n[자체픽업]\n- 제공 픽업: 입퇴실\n- 장소: 큰산너머입구 정류장(영흥도 방향 790번 버스 종점 3정거장 전)\n- 이용 요금: 무료\n- 픽업 가능 정원: 4명\n\n[마트픽업]\n- 제공 픽업: 입퇴실\n- 마트명: 영흥수협 한국마트\n- 장소: 영흥수협 한국마트\n- 이용 요금: 무료\n- 픽업 가능 정원: 8명\n※ 영흥수협 한국마트에서 50,000원 이상 구매 시 가능합니다.\n※ 자세한 자항은 펜션에 문의 바랍니다.\n\n[교통편]\n- 네비 주소: 인천광역시 옹진군 영흥면 선재리 472\n\n[대중교통]\n- 지하철 4호선 오이도역에서 매시간 15분에 출발하는 영흥도 방향 광역버스 790번(신강교통)을 타고 영흥도 정류장에서 하차하시면 됩니다.\n※ 790번 노선버스는 현금 및 교통카드 승차만 가능하오니 양지 바랍니다. (매표를 하지 않습니다.) \n※ 마을버스: 장경리, 심리포 방향 운행하는 마을버스는 신백승 버스와 연계 운행 되고 있습니다.",
+    "reservationGuide": "- 애견동반 불가합니다.\n- 미성년자는 보호자 동반 없이 입실이 불가합니다.\n- 객실 내 육류, 튀김류, 생선류 조리 불가합니다.\n- 객실 내에서는 화재위험물질 (화약, 폭죽 등)은 사용하실 수 없습니다.",
+    "province": "도/시",
+    "city": "시/군/구",
+    "domain": "illuapenthouse.kr",
+    "realtimeBookingId": "",
+    "ybsId": "",
+    "tripPropertyId": "14051",
+    "partnerType": "distributor_b",
+    "tripProviderName": "(주)신비서",
+    "amenities": [
+      "주차장",
+      "흡연구역(지정장소)"
+    ],
+    "nearbyAttractions": [
+      "바다(도보5분)",
+      "갯벌",
+      "해수욕장"
+    ],
+    "services": [
+      "파티/이벤트가능"
+    ],
+    "propertyThemes": [ ],
+    "propertyTypes": [ ],
+    "businessInfo": {
+      "businessName": "일루아펜션",
+      "businessNumber": "121-22-78087",
+      "representativeName": "육광자",
+      "businessAddress": "인천 옹진군 영흥면 선재로170번안길 42-42",
+      "businessPhone": "",
+      "businessEmail": "",
+      "businessType": "corporate",
+      "businessCategory": "숙박",
+      "eCommerceRegistrationNumber": ""
+    },
+    "contractInfo": {
+      "contractStartDate": "2025-09-10T00:00:00.000Z",
+      "contractEndDate": "2025-09-12T00:00:00.000Z",
+      "contractStatus": "active",
+      "contactName": "담당자명",
+      "contactEmail": "담당자 이메일",
+      "contactPhone": "담당자 전화번호",
+      "paymentTerms": null,
+      "cancellationPolicy": null,
+      "bankName": "은행명",
+      "accountNumber": "계좌번호",
+      "accountHolder": "예금주",
+      "commissionRate": 0,
+      "securityDeposit": 0
+    },
+    "facilities": [
+      {
+        "id": "01a2731a-4e44-7116-8458-3f22aa516da1",
+        "name": "오션뷰",
+        "description": "창 너머로 펼쳐지는 풍경이\n머무는 시간의 흐름을 한층 더 여유롭게 만듭니다.",
+        "usageGuide": "",
+        "displayOrder": 0,
+        "images": [
+          {
+            "id": "01a2731a-58d1-75b7-bc55-d0ceb6b08a72",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7116-8458-3f22aa516da1/main/1797227435905-s1tq2ghaw5.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2731a-5900-76c9-9d3f-7c0d45c8bac7",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7116-8458-3f22aa516da1/main/1797227435905-yeif9ydqs2.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2731a-59d6-7d4a-8191-2cbdb3864e33",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7116-8458-3f22aa516da1/main/1797227435959-u5f9739s0d.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2731a-5907-7caf-822d-f543863b4b25",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7116-8458-3f22aa516da1/main/1797227435958-b4113jijdb.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a23572-fd97-72ed-b59f-ea67b2e4b1b3",
+        "name": "스파",
+        "description": "",
+        "usageGuide": "[월풀스파]\n- 이용 객실: 비스타 스파\n- 수용 인원: 2인\n- 욕실용품 및 입욕제 제공\n\n[제트스파]\n- 이용 객실: 디럭스 스파, 스위트 펜트하우스, 그랜드 펜트하우스, Vip 스위트풀하우스\n- 수용 인원: 4~6인\n\n[스위밍스파+제트스파]\n- 이용 객실: 인피니티풀빌라\n- 수용 인원: 4~8인\n\n※ 공통 이용 안내\n- 이용 요금: 무료\n- 이용 시간: ~22:00\n- 온도 조절: 가능",
+        "displayOrder": 1,
+        "images": [
+          {
+            "id": "01a27316-43bc-7944-937c-6f70c7975f1c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd97-72ed-b59f-ea67b2e4b1b3/main/1797227168334-gvze4kuwur.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-44be-7561-be14-6c00af0c25e3",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd97-72ed-b59f-ea67b2e4b1b3/main/1797227168334-vt7mnu9585.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-43ed-74bf-b7fc-e1f4ee1c5060",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd97-72ed-b59f-ea67b2e4b1b3/main/1797227168332-xase0bmylp.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-44c1-704c-a8b7-e9ac10e3df4d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd97-72ed-b59f-ea67b2e4b1b3/main/1797227168335-h6fce6muff.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-43f1-7a1e-9ff6-092332cca195",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd97-72ed-b59f-ea67b2e4b1b3/main/1797227168334-svp32w3mvc.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a272b6-5855-71af-837b-1b047cceeea4",
+        "name": "개별수영장",
+        "description": "",
+        "usageGuide": "- 이용 객실: 인피니티풀빌라, VIP스위트풀하우스\n- 운영 계절: 사계절 \n- 온도: 온수\n- 이용 요금: 30,000원(1박기준/현장결제)\n- 이용 복장: 래시가드, 수영복 \n- 수영장 크기: 4m x 1.2m (수용 인원 4명 이상) \n※ 우천 시 이용 가능(실내 운영)",
+        "displayOrder": 2,
+        "images": [
+          {
+            "id": "01a27316-47b9-7e92-bd11-2bd8b8728734",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a272b6-5855-71af-837b-1b047cceeea4/main/1797227169149-hrubqb8dey.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-4740-7435-b059-178aee6c3038",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a272b6-5855-71af-837b-1b047cceeea4/main/1797227169148-x9rlrh3q7a.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-4851-7843-bf93-96190a6d1402",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a272b6-5855-71af-837b-1b047cceeea4/main/1797227169155-m587upvqxb.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a23572-fd6b-7381-ab13-4d0acad021e3",
+        "name": "개별바베큐",
+        "description": "",
+        "usageGuide": "- 이용 객실: 전 객실\n- 이용 장소: 개별 테라스\n- 바베큐 형태: 숯\n- 제공 구성: 슻+그릴\n- 이용 요금: 2인: 20,000원 / 1인 추가 시 5,000원(1박기준/현장결제)\n- 신청:사전예약\n- 이용 시간: 15:00 ~ 22:00\n- 준비 소요시간: 10분\n- 우천 시: 가능\n- 동계 시: 가능\n- 강풍 시: 가능",
+        "displayOrder": 3,
+        "images": [
+          {
+            "id": "01a27316-3d59-78c7-a716-2394e0d688fa",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd6b-7381-ab13-4d0acad021e3/main/1797227166732-2kvszelh7p.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-3e4c-777d-b563-82accfd71f57",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd6b-7381-ab13-4d0acad021e3/main/1797227166733-ow9cfetezp.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a2731a-4e44-7931-b675-cd57a608be61",
+        "name": "야외테라스",
+        "description": "아름다운 바다의 풍경을 바라보며\n여유로운 휴식의 시간을 보내보세요.",
+        "usageGuide": "",
+        "displayOrder": 4,
+        "images": [
+          {
+            "id": "01a2731a-5b8d-71aa-a425-88a263063e4d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7931-b675-cd57a608be61/main/1797227436603-y61cx7fl0g.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2731a-5bd8-7c5f-bdee-f8a5b6296996",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7931-b675-cd57a608be61/main/1797227436601-df9iwbovfc.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2731a-5c50-7451-b18a-ec9ba5896a7e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7931-b675-cd57a608be61/main/1797227436606-eyzor5m653.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2731a-5b58-76f0-a09c-bbf108fe3d56",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7931-b675-cd57a608be61/main/1797227436601-ra49ttzjf1.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a23572-fd96-739f-8b77-ed41661f088e",
+        "name": "공용수영장",
+        "description": "",
+        "usageGuide": "- 운영 기간: 4월~10월\n- 이용 시간: 09:00~11:00\n- 15:00~21:00 \n- 온도: 냉수\n- 이용 복장: 래시가드, 수영복\n- 수영장 크기: 25평\n- 우천 시 이용 가능",
+        "displayOrder": 5,
+        "images": [
+          {
+            "id": "01a27316-3960-7a20-82e8-e682e1a8924d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-739f-8b77-ed41661f088e/main/1797227165638-m0p3mv1z1p.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-3b89-77ed-a3d3-76293e56f1e4",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-739f-8b77-ed41661f088e/main/1797227165627-t8ikifrz0y.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-3945-72f8-9c81-df8740827744",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-739f-8b77-ed41661f088e/main/1797227165627-3ocxfcufz3.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-3b3d-7b45-a119-d9a8984bcb0c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-739f-8b77-ed41661f088e/main/1797227165641-ni3xhuir4n.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-396c-7bdd-b67b-f1ccb038c4c8",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-739f-8b77-ed41661f088e/main/1797227165625-pgv7l2oshx.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a23572-fd96-7dfc-80bb-693dd0f27421",
+        "name": "부대시설",
+        "description": "",
+        "usageGuide": "- 카페\n- 조개 그림 그리기 체험, 엽서 제작(캘리그라피) 체험",
+        "displayOrder": 6,
+        "images": [
+          {
+            "id": "01a27316-417b-7b39-a051-dce1c839fd87",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-7dfc-80bb-693dd0f27421/main/1797227167451-nenl6908y7.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-4185-7325-a4e9-0d3ccfd84c8e",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-7dfc-80bb-693dd0f27421/main/1797227167453-qjxa2a52ey.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-417b-721b-92fd-16fea3a018f5",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-7dfc-80bb-693dd0f27421/main/1797227167452-uq6g5awjrr.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-418d-7dc0-bdcf-5566a5f3803f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-7dfc-80bb-693dd0f27421/main/1797227167455-bynj2yexfp.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-406a-7401-bdd7-751f7fd438c7",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-7dfc-80bb-693dd0f27421/main/1797227167459-g8ta067gu1.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-402b-7706-a62d-e9e3b88e5539",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-7dfc-80bb-693dd0f27421/main/1797227167459-48qpht3wk6.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-418d-7ed0-b95c-5d680d7c2fb0",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-7dfc-80bb-693dd0f27421/main/1797227167462-wueng34shy.jpg",
+            "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-4137-7d8f-ba94-33425996c9e6",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-7dfc-80bb-693dd0f27421/main/1797227167457-5e200mwg8w.jpg",
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27316-418b-74d4-81e1-6441dd763e29",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd96-7dfc-80bb-693dd0f27421/main/1797227167462-ny8brrlj40.jpg",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      },
+      {
+        "id": "01a23572-fd97-7641-bada-a0a645380f9b",
+        "name": "편의 및 주변 시설",
+        "description": "",
+        "usageGuide": "- 와이파이 보유\n- 소화기 보유\n- 연기 감지기 보유\n- 자전거 대여\n- 만화책 대여\n- 엘레베이터 미보유\n- 넷플릭스 이용 가능\n※ 넷플릭스 개인계정 필요\n- OTT, 디즈니+, 티빙 이용 가능\n※ OTT 개인계정 필요\n\n[주변 여행지]\n- 선재도 목섬: 차량 3분\n- 장경리 해수욕장: 차량 15분\n- 수산물 직판장: 차량 5분\n- 바다낚시: 차량 5분\n- 갯벌체험: 차량 3분\n- 십리포 해수욕장: 차량 10분\n- 제부도: 차량 15분\n- 해솔길 구봉도: 차량 5분\n- 아일랜드골프장: 차량 5분",
+        "displayOrder": 7,
+        "images": [
+          {
+            "id": "01a2731a-56fb-762d-b092-ef7ed5426452",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd97-7641-bada-a0a645380f9b/main/1797227435386-ro0r0q1ui2.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2731a-56fb-717b-ad4f-4e559646e0d0",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd97-7641-bada-a0a645380f9b/main/1797227435393-kyx4tpa0ww.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2731a-571f-713e-9bd9-5f6ddde4ee6a",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd97-7641-bada-a0a645380f9b/main/1797227435393-0h70owkive.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2731a-571e-7b09-927c-b4eabfb56252",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd97-7641-bada-a0a645380f9b/main/1797227435393-li8uv4sps3.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          }
+        ]
+      }
+    ],
+    "refundPolicies": [
+      {
+        "refundProcessingDays": 10,
+        "refundRate": 100
+      },
+      {
+        "refundProcessingDays": 9,
+        "refundRate": 90
+      },
+      {
+        "refundProcessingDays": 8,
+        "refundRate": 80
+      },
+      {
+        "refundProcessingDays": 7,
+        "refundRate": 70
+      },
+      {
+        "refundProcessingDays": 6,
+        "refundRate": 60
+      },
+      {
+        "refundProcessingDays": 5,
+        "refundRate": 50
+      },
+      {
+        "refundProcessingDays": 4,
+        "refundRate": 40
+      },
+      {
+        "refundProcessingDays": 3,
+        "refundRate": 30
+      },
+      {
+        "refundProcessingDays": 2,
+        "refundRate": 20
+      },
+      {
+        "refundProcessingDays": 1,
+        "refundRate": 10
+      },
+      {
+        "refundProcessingDays": 0,
+        "refundRate": 0
+      }
+    ],
+    "refundSettings": {
+      "customerRefundNotice": "",
+      "immediateRefundEnabled": true,
+      "immediateRefundTimeLimit": "60",
+      "immediateRefundMinuteLimit": "10",
+      "sameDayReservationHourLimit": "0"
+    },
+    "images": [
+      {
+        "thumbnail": [ ],
+        "exterior": [ ],
+        "surrounding": [ ],
+        "commonArea": [ ]
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "01a235c6-cfbb-7e98-9361-afa24be9bc65",
+      "name": "비스타 스파 A1(월풀스파,커플룸)",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1+개별바비큐\r\n바다전망, 17평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,전자레인지,식탁,세면도구,스파/월풀,커피포트,화장대,개별바비큐,정수기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 56.2,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "스파/월풀",
+        "헤어드라이어",
+        "세면도구",
+        "개별바비큐",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "정수기",
+        "화장대",
+        "금연",
+        "남녀공용",
+        "욕실용품",
+        "식탁"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [ ],
+          "interior": [ ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 1
+    },
+    {
+      "id": "01a235c6-d609-7c4b-9b23-5c6f548e53fa",
+      "name": "비스타 스파 B1(월풀스파,오션뷰,커플룸)",
+      "description": "원룸형, 침대룸(더블침대1)+주방1+화장실1+개별바비큐\r\n바다전망, 17평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,전자레인지,식탁,세면도구,스파/월풀,커피포트,화장대,개별바비큐,테라스,정수기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 56.2,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "스파/월풀",
+        "헤어드라이어",
+        "세면도구",
+        "개별바비큐",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "정수기",
+        "화장대",
+        "테라스",
+        "금연",
+        "남녀공용",
+        "욕실용품",
+        "식탁"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [ ],
+          "interior": [ ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 2
+    },
+    {
+      "id": "01a235c6-d407-789b-b71c-8936c739d9cf",
+      "name": "비스타 스파 B2(월풀스파,오션뷰,커플룸)",
+      "description": "독채형+원룸형, 침대룸(더블침대1)+주방1+화장실1+개별바비큐\r\n바다전망, 17평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,전자레인지,식탁,세면도구,스파/월풀,커피포트,화장대,개별바비큐,테라스,정수기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 56.2,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 0,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "스파/월풀",
+        "헤어드라이어",
+        "세면도구",
+        "개별바비큐",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "정수기",
+        "화장대",
+        "테라스",
+        "금연",
+        "남녀공용",
+        "욕실용품",
+        "식탁"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "독채",
+        "원룸형"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [ ],
+          "interior": [ ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 3
+    },
+    {
+      "id": "01a235c6-d73e-7d64-a976-f20dbb1e0afc",
+      "name": "비스타 스파 C1(월풀스파,오션뷰,커플룸)",
+      "description": "복층형, 거실1+침대룸(더블침대1)+주방1+화장실1+개별바비큐\r\n바다전망, 21평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,전자레인지,식탁,세면도구,스파/월풀,커피포트,화장대,개별바비큐,테라스,정수기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 69.42,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 1,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "스파/월풀",
+        "헤어드라이어",
+        "세면도구",
+        "개별바비큐",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "정수기",
+        "화장대",
+        "테라스",
+        "금연",
+        "남녀공용",
+        "욕실용품",
+        "식탁"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "복층"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [ ],
+          "interior": [ ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 4
+    },
+    {
+      "id": "01a235c6-d89b-78a4-b40b-1af213e706c3",
+      "name": "비스타 스파 C2(월풀스파,오션뷰,커플룸)",
+      "description": "복층형, 거실1+침대룸(더블침대1)+주방1+화장실1+개별바비큐\r\n바다전망, 21평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,전자레인지,식탁,세면도구,스파/월풀,커피포트,화장대,개별바비큐,테라스,정수기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 69.42,
+      "baseOccupancy": 2,
+      "maxOccupancy": 2,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 1,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "스파/월풀",
+        "헤어드라이어",
+        "세면도구",
+        "개별바비큐",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "정수기",
+        "화장대",
+        "테라스",
+        "금연",
+        "남녀공용",
+        "욕실용품",
+        "식탁"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "복층"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [ ],
+          "interior": [ ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 5
+    },
+    {
+      "id": "01a235c6-d9ef-736a-81c7-56e965922761",
+      "name": "디럭스 스파(제트스파,오션뷰,가족룸)",
+      "description": "복층형, 거실1+침대룸(더블침대2)+주방1+화장실1+개별바비큐\r\n바다전망, 45평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,전자레인지,식탁,세면도구,스파/월풀,커피포트,화장대,개별바비큐,테라스,정수기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 148.76,
+      "baseOccupancy": 2,
+      "maxOccupancy": 4,
+      "totalRoomCount": {
+        "bedroom": 1,
+        "bathroom": 1,
+        "livingRoom": 1,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 2,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "스파/월풀",
+        "헤어드라이어",
+        "세면도구",
+        "개별바비큐",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "정수기",
+        "화장대",
+        "테라스",
+        "금연",
+        "남녀공용",
+        "욕실용품",
+        "식탁"
+      ],
+      "roomViews": [
+        "바다전망(씨뷰)"
+      ],
+      "roomStructures": [
+        "복층"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [ ],
+          "interior": [ ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 6
+    },
+    {
+      "id": "01a235c6-d7d6-7d66-b9a7-58540fe08c75",
+      "name": "스위트 펜트하우스A(제트스파,투룸,가족룸)",
+      "description": "독채형+복층형, 거실1+침대룸(더블침대2)+침대룸(더블침대1)+주방1+화장실2+개별바비큐\r\n49평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,전자레인지,식탁,세면도구,스파/월풀,커피포트,화장대,개별바비큐,테라스,정수기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 161.98,
+      "baseOccupancy": 4,
+      "maxOccupancy": 8,
+      "totalRoomCount": {
+        "bedroom": 2,
+        "bathroom": 2,
+        "livingRoom": 1,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 2,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "스파/월풀",
+        "헤어드라이어",
+        "세면도구",
+        "개별바비큐",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "정수기",
+        "화장대",
+        "테라스",
+        "금연",
+        "남녀공용",
+        "욕실용품",
+        "식탁"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "독채",
+        "복층"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [ ],
+          "interior": [ ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 7
+    },
+    {
+      "id": "01a235c6-da65-7bf5-aaf7-6f66b638396f",
+      "name": "스위트 펜트하우스B(제트스파,투룸,가족룸)",
+      "description": "독채형+복층형, 거실1+침대룸(더블침대2)+침대룸(더블침대1)+주방1+화장실2+개별바비큐\r\n49평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,전자레인지,식탁,세면도구,스파/월풀,커피포트,화장대,개별바비큐,테라스,정수기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 161.98,
+      "baseOccupancy": 4,
+      "maxOccupancy": 8,
+      "totalRoomCount": {
+        "bedroom": 2,
+        "bathroom": 2,
+        "livingRoom": 1,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 2,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "스파/월풀",
+        "헤어드라이어",
+        "세면도구",
+        "개별바비큐",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "정수기",
+        "화장대",
+        "테라스",
+        "금연",
+        "남녀공용",
+        "욕실용품",
+        "식탁"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "독채",
+        "복층"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [ ],
+          "interior": [ ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 8
+    },
+    {
+      "id": "01a235e2-1a61-75ce-9c08-cb865aa1f097",
+      "name": "인피니티풀빌라(수영장,제트스파,포켓볼,룰렛,와인바)",
+      "description": "복층형, 거실1+침대룸(더블침대1)+침대룸(더블침대1)+주방1+화장실2+개별바비큐+개별수영장\r\n70평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,전자레인지,식탁,세면도구,스파/월풀,커피포트,화장대,개별바비큐,테라스,정수기,개별수영장,파티룸",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 231.41,
+      "baseOccupancy": 4,
+      "maxOccupancy": 8,
+      "totalRoomCount": {
+        "bedroom": 2,
+        "bathroom": 2,
+        "livingRoom": 1,
+        "ondol": 0,
+        "kitchen": 1
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "스파/월풀",
+        "헤어드라이어",
+        "세면도구",
+        "개별바비큐",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "정수기",
+        "화장대",
+        "테라스",
+        "금연",
+        "개별수영장",
+        "파티룸",
+        "남녀공용",
+        "욕실용품",
+        "식탁"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "복층"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [ ],
+          "interior": [ ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 9
+    },
+    {
+      "id": "01a235e2-1cd8-72d6-acc9-782fdf61d74e",
+      "name": "그랜드 펜트하우스(제트스파,더블6,독채룸4,가족룸)",
+      "description": "독채형+복층형, 거실1+침대룸(더블침대2)+침대룸(더블침대2)+침대룸(더블침대1)+침대룸(더블침대1)+주방2+화장실4+개별바비큐\r\n98평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,전자레인지,식탁,세면도구,스파/월풀,커피포트,화장대,개별바비큐,테라스,정수기",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 323.97,
+      "baseOccupancy": 6,
+      "maxOccupancy": 12,
+      "totalRoomCount": {
+        "bedroom": 4,
+        "bathroom": 4,
+        "livingRoom": 1,
+        "ondol": 0,
+        "kitchen": 2
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 2,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 2,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 3,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 4,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "스파/월풀",
+        "헤어드라이어",
+        "세면도구",
+        "개별바비큐",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "정수기",
+        "화장대",
+        "테라스",
+        "금연",
+        "남녀공용",
+        "욕실용품",
+        "식탁"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "독채",
+        "복층"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [ ],
+          "interior": [ ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 10
+    },
+    {
+      "id": "01a235e2-1e00-778c-a96a-e5144833c755",
+      "name": "VIP스위트풀하우스(수영장,포켓볼,룰렛,와인바)",
+      "description": "독채형+복층형, 거실2+침대룸(더블침대2)+침대룸(더블침대2)+침대룸(더블침대1)+주방2+화장실3+개별바비큐+개별수영장\r\n115평\r\n욕실용품,남녀공용,TV,금연,냉장고,에어컨,전기밥솥,취사시설/도구,드라이기,전자레인지,식탁,세면도구,스파/월풀,커피포트,화장대,개별바비큐,테라스,정수기,개별수영장,파티룸",
+      "roomInfo": "",
+      "usageGuide": "",
+      "group": null,
+      "size": 380.17,
+      "baseOccupancy": 4,
+      "maxOccupancy": 12,
+      "totalRoomCount": {
+        "bedroom": 3,
+        "bathroom": 3,
+        "livingRoom": 2,
+        "ondol": 0,
+        "kitchen": 2
+      },
+      "bedTypes": [
+        "더블 베드"
+      ],
+      "bedConfigs": [
+        {
+          "roomIndex": 1,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 2,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 2,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 2,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        },
+        {
+          "roomIndex": 3,
+          "roomKind": "bedroom",
+          "bedCount": {
+            "double": 1,
+            "single": 0,
+            "bunkBed": 0,
+            "queen": 0,
+            "king": 0,
+            "family": 0,
+            "sofaBed": 0,
+            "beddingSet": 0
+          }
+        }
+      ],
+      "amenities": [
+        "스파/월풀",
+        "헤어드라이어",
+        "세면도구",
+        "개별바비큐",
+        "에어컨",
+        "TV",
+        "취사시설/도구",
+        "전기밥솥",
+        "냉장고",
+        "전자레인지",
+        "전기포트",
+        "정수기",
+        "화장대",
+        "테라스",
+        "금연",
+        "개별수영장",
+        "파티룸",
+        "남녀공용",
+        "욕실용품",
+        "식탁"
+      ],
+      "roomViews": [ ],
+      "roomStructures": [
+        "독채",
+        "복층"
+      ],
+      "status": "active",
+      "timeSettings": {
+        "timeSettingType": "property",
+        "checkin": "15:00",
+        "checkout": "11:00",
+        "checkinDeadline": "22:00"
+      },
+      "roomOptions": {
+        "petState": "N",
+        "poolState": "N",
+        "barbecueState": "Y"
+      },
+      "images": [
+        {
+          "thumbnail": [ ],
+          "interior": [ ],
+          "exterior": [ ]
+        }
+      ],
+      "displayOrder": 11
+    }
+  ],
+  "homepage": {
+    "id": "01a2732b-56fd-78fc-bd24-8af8f97ed366",
+    "domain": "illuapenthouse.kr",
+    "templateType": "trip_i",
+    "images": [
+      {
+        "logo": [ ]
+      }
+    ],
+    "seo": {
+      "title": "",
+      "description": "",
+      "keywords": "",
+      "naverSiteVerification": "",
+      "googleSiteVerification": ""
+    },
+    "socialLinks": {
+      "facebook": null,
+      "instagram": null,
+      "blog": null,
+      "youtube": null
+    },
+    "customFields": {
+      "pages": {
+        "index": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              },
+              "closing": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              },
+              "essence": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              },
+              "gallery": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              },
+              "signature": {
+                "title": "",
+                "images": [ ],
+                "videos": [ ],
+                "mediaType": "image",
+                "description": ""
+              }
+            }
+          ]
+        },
+        "directions": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ]
+              },
+              "notice": {
+                "title": "",
+                "description": ""
+              }
+            }
+          ]
+        },
+        "main": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ],
+                "description": ""
+              },
+              "about": [ ]
+            }
+          ]
+        },
+        "room": [ ],
+        "facility": [ ],
+        "reservation": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ]
+              },
+              "about": {
+                "title": "",
+                "images": [ ],
+                "description": ""
+              }
+            }
+          ]
+        },
+        "nearbyAttractions": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ],
+                "description": ""
+              },
+              "about": [ ],
+              "enabled": false
+            }
+          ]
+        },
+        "layoutMap": {
+          "sections": [
+            {
+              "hero": {
+                "title": "",
+                "images": [ ],
+                "description": ""
+              },
+              "about": {
+                "title": "",
+                "images": [ ],
+                "description": ""
+              },
+              "enabled": false
+            }
+          ]
+        },
+        "landing": {
+          "sections": [
+            {
+              "hero": {
+                "images": [ ]
+              },
+              "about": [ ],
+              "enabled": false
+            }
+          ]
+        }
+      },
+      "popup": {
+        "popups": [ ]
+      },
+      "theme": {
+        "font": {
+          "koMain": null,
+          "koSub": null,
+          "enMain": null
+        },
+        "color": null
+      },
+      "property": {
+        "name": "선재도 일루아 오션뷰 스파 펜션",
+        "images": [ ],
+        "nameEn": "Seonjaedo Ilua Ocean View Spa Pension"
+      },
+      "roomtypes": [
+        {
+          "id": "01a235c6-cfbb-7e98-9361-afa24be9bc65",
+          "images": [ ]
+        },
+        {
+          "id": "01a235c6-d609-7c4b-9b23-5c6f548e53fa",
+          "images": [ ]
+        },
+        {
+          "id": "01a235c6-d407-789b-b71c-8936c739d9cf",
+          "images": [ ]
+        },
+        {
+          "id": "01a235c6-d73e-7d64-a976-f20dbb1e0afc",
+          "images": [ ]
+        },
+        {
+          "id": "01a235c6-d89b-78a4-b40b-1af213e706c3",
+          "images": [ ]
+        },
+        {
+          "id": "01a235c6-d9ef-736a-81c7-56e965922761",
+          "images": [ ]
+        },
+        {
+          "id": "01a235c6-d7d6-7d66-b9a7-58540fe08c75",
+          "images": [ ]
+        },
+        {
+          "id": "01a235c6-da65-7bf5-aaf7-6f66b638396f",
+          "images": [ ]
+        },
+        {
+          "id": "01a235e2-1a61-75ce-9c08-cb865aa1f097",
+          "images": [ ]
+        },
+        {
+          "id": "01a235e2-1cd8-72d6-acc9-782fdf61d74e",
+          "images": [ ]
+        },
+        {
+          "id": "01a235e2-1e00-778c-a96a-e5144833c755",
+          "images": [ ]
+        }
+      ],
+      "footer": {
+        "ruralStayMark": null,
+        "ruralStayMarks": [ ]
+      }
+    }
+  }
+}
