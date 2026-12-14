@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.14.0",
-    "generatedAt": "2026-12-14T06:53:51.183842083Z",
+    "version": "1.15.0",
+    "generatedAt": "2026-12-14T06:55:33.813711566Z",
     "templateType": "trip_i",
     "propertyId": "01a22c02-14cf-7b22-bc14-ae18c75f0e82",
     "homepageId": "01a2732b-56fd-78fc-bd24-8af8f97ed366"
@@ -2563,7 +2563,7 @@
           "sections": [
             {
               "hero": {
-                "title": "",
+                "title": "A Little Closer to the Sea",
                 "images": [
                   {
                     "id": "01a27345-2b5f-7934-9e7d-c6f22d3292ce",
@@ -2670,7 +2670,7 @@
                     "blockId": null
                   }
                 ],
-                "description": ""
+                "description": "창 너머로 잔잔한 바다가 펼쳐지고\n따스한 햇살이 공간을 가득 채웁니다.\n바다를 바라보며 온전히 휴식의 시간을 보내세요."
               },
               "about": [
                 {
