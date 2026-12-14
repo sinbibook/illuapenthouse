@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.21.0",
-    "generatedAt": "2026-12-14T07:20:11.566612349Z",
+    "version": "1.22.0",
+    "generatedAt": "2026-12-14T07:29:15.733247349Z",
     "templateType": "trip_i",
     "propertyId": "01a22c02-14cf-7b22-bc14-ae18c75f0e82",
     "homepageId": "01a2732b-56fd-78fc-bd24-8af8f97ed366"
@@ -81,17 +81,9 @@
         "displayOrder": 0,
         "images": [
           {
-            "id": "01a2731a-58d1-75b7-bc55-d0ceb6b08a72",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7116-8458-3f22aa516da1/main/1797227435905-s1tq2ghaw5.jpg",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
             "id": "01a2731a-5900-76c9-9d3f-7c0d45c8bac7",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7116-8458-3f22aa516da1/main/1797227435905-yeif9ydqs2.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -99,6 +91,14 @@
           {
             "id": "01a2731a-59d6-7d4a-8191-2cbdb3864e33",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7116-8458-3f22aa516da1/main/1797227435959-u5f9739s0d.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a2731a-58d1-75b7-bc55-d0ceb6b08a72",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a2731a-4e44-7116-8458-3f22aa516da1/main/1797227435905-s1tq2ghaw5.jpg",
             "sortOrder": 2,
             "description": "",
             "isSelected": true,
@@ -215,6 +215,22 @@
             "id": "01a27316-3e4c-777d-b563-82accfd71f57",
             "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd6b-7381-ab13-4d0acad021e3/main/1797227166733-ow9cfetezp.jpg",
             "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27373-9c8a-7acc-9119-4d69bbeaa492",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd6b-7381-ab13-4d0acad021e3/main/1797233285175-y44befuvbc.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null
+          },
+          {
+            "id": "01a27373-9b0e-779d-8e72-a6bdf40d2398",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/01a23572-fd6b-7381-ab13-4d0acad021e3/main/1797233285192-8b70e590dr.jpg",
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
