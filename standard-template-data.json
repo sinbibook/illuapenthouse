@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.13.0",
-    "generatedAt": "2026-12-14T06:47:21.124776621Z",
+    "version": "1.14.0",
+    "generatedAt": "2026-12-14T06:53:51.183842083Z",
     "templateType": "trip_i",
     "propertyId": "01a22c02-14cf-7b22-bc14-ae18c75f0e82",
     "homepageId": "01a2732b-56fd-78fc-bd24-8af8f97ed366"
@@ -22,12 +22,12 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22:00 이후 입실 시 펜션에 사전 문의 바랍니다.",
-    "usageGuide": "[공지사항]\n- 애견동반 불가합니다.\n- 미성년자는 보호자 동반 없이 입실이 불가합니다.\n- 객실 내 육류, 튀김류, 생선류 조리 불가합니다.\n- 객실 내에서는 화재위험물질 (화약, 폭죽 등)은 사용하실 수 없습니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22:00 이후 입실 시 펜션에 사전 문의 바랍니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 유아도 기준인원에 포함됩니다\n※ 최대인원 초과 불가합니다.\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 개별 테라스\n- 바베큐 형태: 숯\n- 제공 구성: 슻+그릴\n- 이용 요금: 2인: 20,000원 / 1인 추가 시 5,000원(1박기준/현장결제)\n- 신청:사전예약\n- 이용 시간: 15:00 ~ 22:00\n- 준비 소요시간: 10분\n- 우천 시: 가능\n- 동계 시: 가능\n- 강풍 시: 가능\n\n[공용수영장]\n- 운영 기간: 4월~10월\n- 이용 시간: 09:00~11:00\n- 15:00~21:00 \n- 온도: 냉수\n- 이용 복장: 래시가드, 수영복\n- 수영장 크기: 25평\n- 우천 시 이용 가능\n\n[개별수영장]\n- 이용 객실: 인피니티풀빌라, VIP스위트풀하우스\n- 운영 계절: 사계절 \n- 온도: 온수\n- 이용 요금: 30,000원(1박기준/현장결제)\n- 이용 복장: 래시가드, 수영복 \n- 수영장 크기: 4m x 1.2m (수용 인원 4명 이상) \n※ 우천 시 이용 가능(실내 운영)\n\n[스파]\n[월풀스파]\n- 이용 객실: 비스타 스파\n- 수용 인원: 2인\n- 욕실용품 및 입욕제 제공\n\n[제트스파]\n- 이용 객실: 디럭스 스파, 스위트 펜트하우스, 그랜드 펜트하우스, Vip 스위트풀하우스\n- 수용 인원: 4~6인\n\n[스위밍스파+제트스파]\n- 이용 객실: 인피니티풀빌라\n- 수용 인원: 4~8인\n\n※ 공통 이용 안내\n- 이용 요금: 무료\n- 이용 시간: ~22:00\n- 온도 조절: 가능\n\n[부대시설]\n- 카페\n- 조개 그림 그리기 체험, 엽서 제작(캘리그라피) 체험\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 소화기 보유\n- 연기 감지기 보유\n- 자전거 대여\n- 만화책 대여\n- 엘레베이터 미보유\n- 넷플릭스 이용 가능\n※ 넷플릭스 개인계정 필요\n- OTT, 디즈니+, 티빙 이용 가능\n※ OTT 개인계정 필요\n\n[주변 여행지]\n- 선재도 목섬: 차량 3분\n- 장경리 해수욕장: 차량 15분\n- 수산물 직판장: 차량 5분\n- 바다낚시: 차량 5분\n- 갯벌체험: 차량 3분\n- 십리포 해수욕장: 차량 10분\n- 제부도: 차량 15분\n- 해솔길 구봉도: 차량 5분\n- 아일랜드골프장: 차량 5분\n\n[주차장]\n- 주차장 보유\n- 요금: 무료\n- 주차 대수: 최대 11대\n- 위치: 펜션 바로 앞\n- 전기차 충전기 이용 불가\n\n[픽업]\n[자체픽업]\n- 제공 픽업: 입퇴실\n- 장소: 큰산너머입구 정류장(영흥도 방향 790번 버스 종점 3정거장 전)\n- 이용 요금: 무료\n- 픽업 가능 정원: 4명\n\n[마트픽업]\n- 제공 픽업: 입퇴실\n- 마트명: 영흥수협 한국마트\n- 장소: 영흥수협 한국마트\n- 이용 요금: 무료\n- 픽업 가능 정원: 8명\n※ 영흥수협 한국마트에서 50,000원 이상 구매 시 가능합니다.\n※ 자세한 자항은 펜션에 문의 바랍니다.\n\n[교통편]\n- 네비 주소: 인천광역시 옹진군 영흥면 선재리 472\n\n[대중교통]\n- 지하철 4호선 오이도역에서 매시간 15분에 출발하는 영흥도 방향 광역버스 790번(신강교통)을 타고 영흥도 정류장에서 하차하시면 됩니다.\n※ 790번 노선버스는 현금 및 교통카드 승차만 가능하오니 양지 바랍니다. (매표를 하지 않습니다.) \n※ 마을버스: 장경리, 심리포 방향 운행하는 마을버스는 신백승 버스와 연계 운행 되고 있습니다.",
+    "usageGuide": "- 애견동반 불가합니다.\n- 미성년자는 보호자 동반 없이 입실이 불가합니다.\n- 객실 내 육류, 튀김류, 생선류 조리 불가합니다.\n- 객실 내에서는 화재위험물질 (화약, 폭죽 등)은 사용하실 수 없습니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 22시 00분\n※ 22:00 이후 입실 시 펜션에 사전 문의 바랍니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 8세 이상\n- 아동: 24개월 이상~8세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 20,000원, 아동 1인 20,000원, 유아 무료\n(1박기준/현장결제)\n※ 유아도 기준인원에 포함됩니다\n※ 최대인원 초과 불가합니다.\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 개별 테라스\n- 바베큐 형태: 숯\n- 제공 구성: 슻+그릴\n- 이용 요금: 2인: 20,000원 / 1인 추가 시 5,000원(1박기준/현장결제)\n- 신청:사전예약\n- 이용 시간: 15:00 ~ 22:00\n- 준비 소요시간: 10분\n- 우천 시: 가능\n- 동계 시: 가능\n- 강풍 시: 가능\n\n[공용수영장]\n- 운영 기간: 4월~10월\n- 이용 시간: 09:00~11:00\n- 15:00~21:00 \n- 온도: 냉수\n- 이용 복장: 래시가드, 수영복\n- 수영장 크기: 25평\n- 우천 시 이용 가능\n\n[개별수영장]\n- 이용 객실: 인피니티풀빌라, VIP스위트풀하우스\n- 운영 계절: 사계절 \n- 온도: 온수\n- 이용 요금: 30,000원(1박기준/현장결제)\n- 이용 복장: 래시가드, 수영복 \n- 수영장 크기: 4m x 1.2m (수용 인원 4명 이상) \n※ 우천 시 이용 가능(실내 운영)\n\n[스파]\n[월풀스파]\n- 이용 객실: 비스타 스파\n- 수용 인원: 2인\n- 욕실용품 및 입욕제 제공\n\n[제트스파]\n- 이용 객실: 디럭스 스파, 스위트 펜트하우스, 그랜드 펜트하우스, Vip 스위트풀하우스\n- 수용 인원: 4~6인\n\n[스위밍스파+제트스파]\n- 이용 객실: 인피니티풀빌라\n- 수용 인원: 4~8인\n\n※ 공통 이용 안내\n- 이용 요금: 무료\n- 이용 시간: ~22:00\n- 온도 조절: 가능\n\n[부대시설]\n- 카페\n- 조개 그림 그리기 체험, 엽서 제작(캘리그라피) 체험\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 소화기 보유\n- 연기 감지기 보유\n- 자전거 대여\n- 만화책 대여\n- 엘레베이터 미보유\n- 넷플릭스 이용 가능\n※ 넷플릭스 개인계정 필요\n- OTT, 디즈니+, 티빙 이용 가능\n※ OTT 개인계정 필요\n\n[주변 여행지]\n- 선재도 목섬: 차량 3분\n- 장경리 해수욕장: 차량 15분\n- 수산물 직판장: 차량 5분\n- 바다낚시: 차량 5분\n- 갯벌체험: 차량 3분\n- 십리포 해수욕장: 차량 10분\n- 제부도: 차량 15분\n- 해솔길 구봉도: 차량 5분\n- 아일랜드골프장: 차량 5분\n\n[주차장]\n- 주차장 보유\n- 요금: 무료\n- 주차 대수: 최대 11대\n- 위치: 펜션 바로 앞\n- 전기차 충전기 이용 불가\n\n[픽업]\n[자체픽업]\n- 제공 픽업: 입퇴실\n- 장소: 큰산너머입구 정류장(영흥도 방향 790번 버스 종점 3정거장 전)\n- 이용 요금: 무료\n- 픽업 가능 정원: 4명\n\n[마트픽업]\n- 제공 픽업: 입퇴실\n- 마트명: 영흥수협 한국마트\n- 장소: 영흥수협 한국마트\n- 이용 요금: 무료\n- 픽업 가능 정원: 8명\n※ 영흥수협 한국마트에서 50,000원 이상 구매 시 가능합니다.\n※ 자세한 자항은 펜션에 문의 바랍니다.\n\n[교통편]\n- 네비 주소: 인천광역시 옹진군 영흥면 선재리 472\n\n[대중교통]\n- 지하철 4호선 오이도역에서 매시간 15분에 출발하는 영흥도 방향 광역버스 790번(신강교통)을 타고 영흥도 정류장에서 하차하시면 됩니다.\n※ 790번 노선버스는 현금 및 교통카드 승차만 가능하오니 양지 바랍니다. (매표를 하지 않습니다.) \n※ 마을버스: 장경리, 심리포 방향 운행하는 마을버스는 신백승 버스와 연계 운행 되고 있습니다.",
     "reservationGuide": "- 애견동반 불가합니다.\n- 미성년자는 보호자 동반 없이 입실이 불가합니다.\n- 객실 내 육류, 튀김류, 생선류 조리 불가합니다.\n- 객실 내에서는 화재위험물질 (화약, 폭죽 등)은 사용하실 수 없습니다.",
     "province": "도/시",
     "city": "시/군/구",
     "domain": "illuapenthouse.kr",
-    "realtimeBookingId": "",
+    "realtimeBookingId": "https://www.bookingplay.co.kr/booking/1/14051",
     "ybsId": "",
     "tripPropertyId": "14051",
     "partnerType": "distributor_b",
@@ -493,7 +493,7 @@
           {
             "id": "01a2733f-93e0-77ac-8b52-abac09b531e8",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/28pFUT1hwPXN.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -503,7 +503,7 @@
           {
             "id": "01a2733f-93e1-74f4-ae81-b234272382ca",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/slEOmLFnIZyD.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -511,7 +511,7 @@
           {
             "id": "01a2733f-93e1-786b-9739-68da43810da3",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/eQJGW92Xz5RH.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -519,7 +519,7 @@
           {
             "id": "01a2733f-93e1-79dd-bf95-1df2cd2c6944",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/D3aQVFjriKhz.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -527,7 +527,7 @@
           {
             "id": "01a2733f-93e1-7aba-8f02-2baadce4a3b0",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/bvWhocCm9O3a.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -535,7 +535,7 @@
           {
             "id": "01a2733f-93e1-7b85-8f33-66f24afc8f18",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/dYD12mjnA8qO.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -543,7 +543,7 @@
           {
             "id": "01a2733f-93e1-7cca-add2-64140d6222da",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/WL4iVRGUa8Pr.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -551,7 +551,7 @@
           {
             "id": "01a2733f-93e1-7e01-bf1a-14644caeb816",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/EoTs6NRZUavr.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -559,7 +559,7 @@
           {
             "id": "01a2733f-93e1-7f89-8656-849db609eb69",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/EgiSJtfzZvTW.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -567,7 +567,7 @@
           {
             "id": "01a2733f-93e2-757d-b008-914df7a7c742",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/G72KmcCAbWMS.jpg",
-            "sortOrder": 10,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -575,7 +575,7 @@
           {
             "id": "01a2733f-93e2-76f9-a126-defd828de457",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/nxYtjgicFy2w.jpg",
-            "sortOrder": 11,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -583,7 +583,7 @@
           {
             "id": "01a2733f-93e2-7860-8d02-70620ecf75b6",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/5lqp17JmGdD2.jpg",
-            "sortOrder": 12,
+            "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -591,7 +591,7 @@
           {
             "id": "01a2733f-93e2-799c-b59b-50b806430c29",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/Mm9vCYyrWoxu.jpg",
-            "sortOrder": 13,
+            "sortOrder": 11,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -599,7 +599,7 @@
           {
             "id": "01a2733f-93e2-7c1b-9779-b4a6f056b967",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/fRB8VrctpHws.jpg",
-            "sortOrder": 14,
+            "sortOrder": 12,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -607,7 +607,7 @@
           {
             "id": "01a2733f-93e2-7d3b-84ad-0edabbec8db7",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/01pVP57WC6rq.jpg",
-            "sortOrder": 15,
+            "sortOrder": 13,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -615,7 +615,7 @@
           {
             "id": "01a2733f-93e3-7481-acba-055e1235b551",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/XjZ6SHFqt8Gv.jpg",
-            "sortOrder": 16,
+            "sortOrder": 14,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -623,7 +623,7 @@
           {
             "id": "01a2733f-93e3-7672-a244-87d73407a09b",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/14/7jfzcBd1Jou5.jpg",
-            "sortOrder": 17,
+            "sortOrder": 15,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -2499,7 +2499,7 @@
                 ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": ""
+                "description": "바다가 내려다보이는 선재도 일루아 오션뷰 스파 펜션에서\n기분 좋은 바람과 함께 편안한 휴식을 즐겨보세요."
               },
               "gallery": {
                 "title": "",
