@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.11.0",
-    "generatedAt": "2026-12-14T06:44:29.063937274Z",
+    "version": "1.12.0",
+    "generatedAt": "2026-12-14T06:46:03.974231173Z",
     "templateType": "trip_i",
     "propertyId": "01a22c02-14cf-7b22-bc14-ae18c75f0e82",
     "homepageId": "01a2732b-56fd-78fc-bd24-8af8f97ed366"
@@ -2543,8 +2543,8 @@
                 "title": "",
                 "images": [
                   {
-                    "id": "01a27346-7670-787c-8082-bb2e2b4dc45a",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2732b-56fd-78fc-bd24-8af8f97ed366/directions_hero/1797230327128-09j47w2irv.jpg",
+                    "id": "01a2734d-1704-772f-8704-5f7ae1770dad",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2732b-56fd-78fc-bd24-8af8f97ed366/directions_hero/1797230761139-x9zowi3gm5.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
@@ -2747,8 +2747,8 @@
                 "title": "",
                 "images": [
                   {
-                    "id": "01a2734b-3a9a-710b-86a7-7d7b890afe71",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2732b-56fd-78fc-bd24-8af8f97ed366/reservation_hero/1797230639466-4ujafk357i.jpg",
+                    "id": "01a2734d-15fa-7af2-b2b2-07abebf13b06",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2732b-56fd-78fc-bd24-8af8f97ed366/reservation_hero/1797230761139-zb0fvo7sr0.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
