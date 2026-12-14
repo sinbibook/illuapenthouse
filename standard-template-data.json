@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.17.0",
-    "generatedAt": "2026-12-14T06:58:31.107379999Z",
+    "version": "1.18.0",
+    "generatedAt": "2026-12-14T06:59:02.275950386Z",
     "templateType": "trip_i",
     "propertyId": "01a22c02-14cf-7b22-bc14-ae18c75f0e82",
     "homepageId": "01a2732b-56fd-78fc-bd24-8af8f97ed366"
@@ -2755,8 +2755,8 @@
                     "blockId": null
                   },
                   {
-                    "id": "01a27358-7dca-7c1d-88fa-bf92b24ad1dd",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2732b-56fd-78fc-bd24-8af8f97ed366/reservation_hero/1797231508544-p6fovoz7ih.jpg",
+                    "id": "01a27358-f899-7ca4-af66-5eb4017da002",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2732b-56fd-78fc-bd24-8af8f97ed366/reservation_hero/1797231540094-3xprrow972.jpg",
                     "sortOrder": 1,
                     "description": "",
                     "isSelected": true,
